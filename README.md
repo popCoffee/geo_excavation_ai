@@ -5,19 +5,18 @@
 quality control on geophysics data. We often get big, complicated datasets from field sensors 
 and it is painful to sift through it to make sure the data was collected properly. 
 
-This is designed to illuminate how you approach building tools for an open-ended problem.
-There is no right answer. You do not need to know any geophysics. You just need to 
+This is designed to illuminate how to approach building tools for an open-ended problem.
+ just need to 
 understand the problem and build a convenient way for a non-engineer to perform a task.
 
 use of AI tools, but even the best tools have limitations. 
-In the live interview, we will discuss together how you used AI and your own problem-solving skills
-together to address the prompt.
 
-## Grading
+
+## Grading--omit
 
 mainly on your product sense (what should be built and why) 
 and your software design (is it clean and organized or messy).
-There's more here than most can finish in 2 hours, so focus on demonstrating your
+There's more here than most can finish in 2 hours, so focus on demonstrating an
 approach rather than aiming for a 100% complete solution. 
 
 ## Submission
