@@ -1,47 +1,24 @@
-# ExploreTech Full Stack Interview
-
--feedback Breaking down the commits and the frontend components into more manageable pieces would have gone a long way in facilitating effective communication and collaboration, which is critical in this role. 
-possible one PR-sized idea per commit; one visible UI concern per file.
---Thank you for taking the time to interview with ExploreTech!
-Please don't spend more than 2 hours on this take-home exercise.
-
-Try to push your submission 24 hours before your live interview
-so that the team can review it prior to the interview.
-
-Be prepared to discuss what you built during the live interview.
-
-This is a starter project that is representative of our tech stack:
-
-- Go backend
-- React frontend
 
 ## Prompt
 
-In this exercise, you are tasked with building a tool to help a geophysicist perform 
+ -- building a tool to help a geophysicist perform 
 quality control on geophysics data. We often get big, complicated datasets from field sensors 
 and it is painful to sift through it to make sure the data was collected properly. 
 
-This exercise is designed to illuminate how you approach building tools for an open-ended problem.
+This is designed to illuminate how you approach building tools for an open-ended problem.
 There is no right answer. You do not need to know any geophysics. You just need to 
 understand the problem and build a convenient way for a non-engineer to perform a task.
 
-We encourage the use of AI tools, but even the best tools have limitations. 
+use of AI tools, but even the best tools have limitations. 
 In the live interview, we will discuss together how you used AI and your own problem-solving skills
 together to address the prompt.
 
-More information can be found in the "Your Task" section.
-
 ## Grading
 
-You will be evaluated mainly on your product sense (what should be built and why) 
+mainly on your product sense (what should be built and why) 
 and your software design (is it clean and organized or messy).
 There's more here than most can finish in 2 hours, so focus on demonstrating your
 approach rather than aiming for a 100% complete solution. 
-
-## Questions
-
-Clarifying questions are welcome and encouraged. To ask a question, please send 
-written questions to Kai Wells (kai.wells@exploretech.ai) or book a brief phone call (see email).
 
 ## Submission
 
@@ -222,3 +199,19 @@ it produces. Each has four columns - `<slot>_id`, `_lat`, `_lon`, `_alt`.
 geometry is measured several times over - 6 to 8 readings each, 1,072 distinct
 geometries across the 7,507 rows. Repeats of the same geometry should agree
 with each other.
+====================
+-feedback Breaking down the commits and the frontend components into more manageable pieces would have gone a long way in facilitating effective communication and collaboration, which is critical in this role. 
+possible one PR-sized idea per commit; one visible UI concern per file.
+--Thank you for taking the time to interview with ExploreTech!
+Please don't spend more than 2 hours on this take-home exercise.
+
+Try to push your submission 24 hours before your live interview
+so that the team can review it prior to the interview.
+
+Be prepared to discuss what you built during the live interview.
+
+This is a starter project that is representative of our tech stack:
+
+- Go backend
+- React frontend
+
